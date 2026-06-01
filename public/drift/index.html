@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Drift — Mobile Swedish Relaxation Massage | Beverly Hills & West Hollywood</title>
+  <meta name="description" content="Experience The Drift — a premier mobile Swedish relaxation massage designed for deep nervous system recovery. Serving West Hollywood, Beverly Hills, Bel Air, Hollywood Hills, and West LA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --white: #FFFFFF; --cream: #F7F4EF; --sand: #EDE8DF;
+      --sage: #8FA888; --sage-light: #B8CCBA;
+      --warm-black: #1A1917;
+      --text-secondary: #6B6762; --text-tertiary: #9C9187;
+      --border: rgba(44,43,40,0.08);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'DM Sans', -apple-system, sans-serif;
+      --gutter: 20px;
+    }
+    @media (min-width: 768px)  { :root { --gutter: 36px; } }
+    @media (min-width: 1200px) { :root { --gutter: 48px; } }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body { font-family: var(--font-body); background: var(--white); color: var(--warm-black); font-size: 16px; line-height: 1.6; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* NAV */
+    .nav { position: sticky; top: 0; z-index: 50; background: rgba(247,244,239,0.95); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 16px var(--gutter); display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { font-family: var(--font-display); font-size: 18px; font-weight: 400; color: var(--warm-black); transition: opacity 0.2s; }
+    .nav-logo:hover { opacity: 0.65; }
+    .nav-logo span { color: var(--sage); }
+    .nav-back { font-size: 13px; color: var(--text-secondary); transition: color 0.2s; }
+    .nav-back:hover { color: var(--sage); }
+
+    /* HERO */
+    .hero { position: relative; overflow: hidden; min-height: 92svh; display: flex; align-items: flex-end; background: var(--warm-black); }
+    .hero-img { position: absolute; inset: 0; background: url('https://images.pexels.com/photos/19641816/pexels-photo-19641816.jpeg') center/cover no-repeat; opacity: 0.35; }
+    .hero-gradient { position: absolute; inset: 0; background: linear-gradient(to top, rgba(26,25,23,0.95) 0%, rgba(26,25,23,0.4) 50%, rgba(26,25,23,0.1) 100%); }
+    .hero-inner { position: relative; padding: clamp(48px,8vw,80px) var(--gutter) clamp(56px,10vw,100px); max-width: 860px; margin: 0 auto; width: 100%; }
+    .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+    .eyebrow-line { width: 28px; height: 1px; background: var(--sage); flex-shrink: 0; }
+    .eyebrow-text { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage); }
+    .eyebrow-text.light { color: var(--sage-light); }
+    .eyebrow-line.light { background: var(--sage-light); }
+    .hero h1 { font-family: var(--font-display); font-size: clamp(56px, 11vw, 104px); font-weight: 300; line-height: 1.0; color: var(--white); margin-bottom: 10px; }
+    .hero h1 em { font-style: italic; color: var(--sage-light); }
+    .hero-tagline { font-family: var(--font-display); font-size: clamp(18px, 3vw, 26px); font-weight: 300; font-style: italic; color: rgba(255,255,255,0.45); margin-bottom: 32px; }
+    .hero-tags { display: flex; gap: 10px; flex-wrap: wrap; }
+    .tag { display: inline-flex; font-size: 12px; font-weight: 500; letter-spacing: 0.06em; color: var(--sage-light); background: rgba(143,168,136,0.1); border: 1px solid rgba(143,168,136,0.2); padding: 6px 14px; border-radius: 100px; }
+
+    /* CONTAINER */
+    .container { max-width: 860px; margin: 0 auto; padding: 0 var(--gutter); }
+
+    /* SECTIONS */
+    .section { padding: clamp(48px,7vw,80px) 0; border-bottom: 1px solid var(--border); }
+    .section h2 { font-family: var(--font-display); font-size: clamp(28px, 4.5vw, 48px); font-weight: 300; line-height: 1.1; color: var(--warm-black); margin-bottom: 22px; }
+    .section h2 em { font-style: italic; }
+    .section p { font-size: 15px; color: var(--text-secondary); line-height: 1.85; margin-bottom: 18px; max-width: 680px; }
+    .section p strong { color: var(--warm-black); font-weight: 500; }
+
+    /* PULL QUOTE */
+    .pull-quote { padding: clamp(36px,5vw,56px) 0; border-bottom: 1px solid var(--border); }
+    blockquote { font-family: var(--font-display); font-size: clamp(22px, 3.5vw, 36px); font-weight: 300; font-style: italic; line-height: 1.35; color: var(--warm-black); padding-left: 24px; border-left: 3px solid var(--sage); }
+    cite { display: block; margin-top: 14px; padding-left: 24px; font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-tertiary); font-style: normal; }
+
+    /* IMG BREAK */
+    .img-break { width: 100%; aspect-ratio: 21/9; object-fit: cover; filter: saturate(0.75) brightness(0.97); }
+    @media (max-width: 600px) { .img-break { aspect-ratio: 4/3; } }
+    .img-caption { font-size: 12px; color: var(--text-tertiary); text-align: center; padding: 12px var(--gutter) 0; font-style: italic; }
+
+    /* BENEFIT GRID */
+    .benefit-grid { display: grid; grid-template-columns: 1fr; gap: 2px; margin-top: 32px; background: var(--border); border-radius: 16px; overflow: hidden; }
+    @media (min-width: 600px) { .benefit-grid { grid-template-columns: 1fr 1fr; } }
+    .benefit-card { background: var(--cream); padding: clamp(22px,3vw,32px); transition: background 0.25s; }
+    .benefit-card:hover { background: var(--white); }
+    .benefit-card h3 { font-family: var(--font-display); font-size: 20px; font-weight: 400; color: var(--warm-black); margin-bottom: 14px; }
+    .benefit-card ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .benefit-card li { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+    .benefit-card li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--sage); flex-shrink: 0; margin-top: 7px; }
+
+    /* TWO COL */
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; padding: clamp(48px,7vw,80px) 0; border-bottom: 1px solid var(--border); }
+    @media (min-width: 768px) { .two-col { grid-template-columns: 1fr 1fr; gap: 64px; } .two-col.reverse .two-col-img { order: -1; } }
+    .two-col-img { aspect-ratio: 4/3; border-radius: 16px; overflow: hidden; }
+    .two-col-img img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.75) brightness(0.97); transition: transform 0.6s ease; }
+    .two-col-img:hover img { transform: scale(1.03); }
+    .two-col-text h2 { font-family: var(--font-display); font-size: clamp(26px, 4vw, 40px); font-weight: 300; line-height: 1.15; color: var(--warm-black); margin-bottom: 18px; }
+    .two-col-text h2 em { font-style: italic; }
+    .two-col-text p { font-size: 15px; color: var(--text-secondary); line-height: 1.85; margin-bottom: 16px; }
+    .two-col-text p strong { color: var(--warm-black); font-weight: 500; }
+
+    /* IDEAL SECTION */
+    .ideal-section { background: var(--warm-black); padding: clamp(52px,8vw,88px) var(--gutter); position: relative; overflow: hidden; }
+    .ideal-glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 75% 30%, rgba(143,168,136,0.07), transparent 60%); }
+    .ideal-inner { max-width: 860px; margin: 0 auto; position: relative; }
+    .ideal-inner h2 { font-family: var(--font-display); font-size: clamp(28px, 5vw, 48px); font-weight: 300; color: var(--white); margin-bottom: 40px; line-height: 1.1; }
+    .ideal-inner h2 em { font-style: italic; color: var(--sage-light); }
+    .ideal-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 560px) { .ideal-grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 900px) { .ideal-grid { grid-template-columns: repeat(3, 1fr); } }
+    .ideal-card { padding: 22px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.07); border-radius: 12px; transition: background 0.25s, border-color 0.25s; }
+    .ideal-card:hover { background: rgba(255,255,255,0.07); border-color: rgba(143,168,136,0.25); }
+    .ideal-card-title { font-family: var(--font-display); font-size: 19px; font-weight: 400; color: var(--white); margin-bottom: 8px; }
+    .ideal-card-desc { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.65; }
+
+    /* CTA */
+    .cta-section { padding: clamp(52px,8vw,88px) var(--gutter); background: var(--cream); text-align: center; }
+    .cta-inner { max-width: 540px; margin: 0 auto; }
+    .cta-label { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage); display: block; margin-bottom: 16px; }
+    .cta-inner h2 { font-family: var(--font-display); font-size: clamp(30px, 5vw, 48px); font-weight: 300; line-height: 1.1; color: var(--warm-black); margin-bottom: 16px; }
+    .cta-inner h2 em { font-style: italic; }
+    .cta-inner p { font-size: 15px; color: var(--text-secondary); line-height: 1.7; margin-bottom: 36px; }
+    .cta-btns { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+    .btn-dark { display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-body); font-size: 15px; font-weight: 500; color: var(--white); background: var(--warm-black); padding: 16px 40px; border-radius: 100px; transition: background 0.2s, transform 0.2s; width: 100%; max-width: 300px; }
+    .btn-dark:hover { background: var(--sage); transform: scale(1.02); }
+    .btn-link { font-size: 13px; color: var(--text-tertiary); text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s; }
+    .btn-link:hover { color: var(--sage); }
+
+    /* FOOTER */
+    .page-footer { background: var(--warm-black); padding: clamp(28px,4vw,40px) var(--gutter); display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+    @media (min-width: 768px) { .page-footer { flex-direction: row; justify-content: space-between; text-align: left; } }
+    .page-footer-logo { font-family: var(--font-display); font-size: 17px; color: rgba(255,255,255,0.5); transition: opacity 0.2s; }
+    .page-footer-logo:hover { opacity: 0.7; }
+    .page-footer-logo span { color: var(--sage); }
+    .page-footer-copy { font-size: 12px; color: rgba(255,255,255,0.2); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="/" class="nav-logo">Massage <span>Near Me</span></a>
+    <a href="/" class="nav-back">← Back to site</a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-img"></div>
+    <div class="hero-gradient"></div>
+    <div class="hero-inner">
+      <div class="eyebrow">
+        <div class="eyebrow-line"></div>
+        <span class="eyebrow-text">In-Home & Suite Care</span>
+      </div>
+      <h1>The<br /><em>Drift.</em></h1>
+      <p class="hero-tagline">Highly evolved Swedish inspired Relaxation Massage in Beverly Hills, West Hollywood & the Westside.</p>
+      <div class="hero-tags">
+        <span class="tag">60 min</span>
+        <span class="tag">90 min</span>
+        <span class="tag">Mobile · We come to you</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <div class="container">
+    <div class="section">
+      <div class="eyebrow" style="margin-bottom:20px">
+        <div class="eyebrow-line"></div>
+        <span class="eyebrow-text">What it is</span>
+      </div>
+      <h2>Not just relaxation —<br /><em>a full nervous system reset.</em></h2>
+      <p>At its foundation, <strong>The Drift</strong> is a deeply evolved, modern interpretation of classic Swedish massage delivered directly to your home, hotel suite, or residence in <strong>West Hollywood, Beverly Hills, Bel Air, and across West Los Angeles</strong>. To call it "just relaxation" would be to miss the point entirely. This session is systematically designed to move your body out of chronic sympathetic overdrive — the constant low-grade fight-or-flight state that most people never fully leave — and bring it into deep, genuine parasympathetic recovery.</p>
+      <p>Through long, continuous gliding strokes (effleurage), gentle kneading (petrissage), and soft rhythmic friction, your therapist engages the sensory nerve network just beneath your skin. This physical contact initiates a cascade of clinical responses through your nervous and endocrine systems that cannot be replicated by rest, sleep, or stillness alone.</p>
+    </div>
+  </div>
+
+  <!-- PULL QUOTE -->
+  <div class="container">
+    <div class="pull-quote">
+      <blockquote>
+        "Most people have forgotten what it actually feels like to be fully relaxed. The Drift is a reminder."
+      </blockquote>
+      <cite>— Massage Near Me · Clinical Philosophy</cite>
+    </div>
+  </div>
+
+  <!-- FULL WIDTH IMAGE -->
+  <img src="./driftpictures/drift.jpg" alt="Swedish massage session - long gliding effleurage strokes for deep relaxation" class="img-break" loading="lazy" />
+  <p class="img-caption">The signature long effleurage strokes of The Drift — unhurried, deliberate, transformative.</p>
+
+  <!-- PHYSIOLOGY -->
+  <div class="container">
+    <div class="section">
+      <div class="eyebrow" style="margin-bottom:20px">
+        <div class="eyebrow-line"></div>
+        <span class="eyebrow-text">The Science</span>
+      </div>
+      <h2>What happens inside<br /><em>your body.</em></h2>
+      <p>When the body is chronically stressed, it overproduces cortisol and adrenaline — hormones that constrict blood vessels, increase muscular tension, impair digestion, and progressively suppress immune function. These effects accumulate silently over months and years.</p>
+      <p>During The Drift, gentle rhythmic manipulation sends direct signals to your brain's limbic system — triggering a measurable reduction in circulating cortisol while simultaneously boosting serotonin and dopamine. Your heart rate drops. Arterial walls soften. Oxygen-rich blood reaches tissues that have been running on reduced supply.</p>
+      <p>This is why clients routinely report exceptional sleep quality in the nights following a session, a lifted mood that persists for days, and a mental clarity that feels — accurately — like a fog has been removed.</p>
+
+      <div class="benefit-grid">
+        <div class="benefit-card">
+          <h3>Nervous System Recovery</h3>
+          <ul>
+            <li>Sedates a chronically overactive sympathetic nervous system</li>
+            <li>Relieves tension headaches and persistent mental fatigue</li>
+            <li>Grounds the body somatically — emotional release is common</li>
+            <li>Restores the natural rhythm between rest and activation</li>
+          </ul>
+        </div>
+        <div class="benefit-card">
+          <h3>Circulatory & Physical</h3>
+          <ul>
+            <li>Improves peripheral circulation and nutrient delivery to tissues</li>
+            <li>Gently lengthens soft tissue, improving flexibility and joint ease</li>
+            <li>Promotes lymphatic return, reducing mild fluid retention</li>
+            <li>Dissolves general aches without post-session soreness</li>
+          </ul>
+        </div>
+        <div class="benefit-card">
+          <h3>Endocrine & Hormonal</h3>
+          <ul>
+            <li>Measurably lowers circulating cortisol levels</li>
+            <li>Boosts serotonin and dopamine production</li>
+            <li>Supports healthy sleep architecture and depth</li>
+            <li>Reduces physiological effects of burnout and exhaustion</li>
+          </ul>
+        </div>
+        <div class="benefit-card">
+          <h3>Skin & Tissue Health</h3>
+          <ul>
+            <li>Stimulates sebaceous glands, improving skin suppleness</li>
+            <li>Increases surface circulation for a natural glow</li>
+            <li>Reduces tension-related holding patterns in facial muscles</li>
+            <li>Enhances overall body awareness and sensory presence</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TWO COL — TECHNIQUE -->
+  <div class="container">
+    <div class="two-col">
+      <div class="two-col-img">
+        <img src="./driftpictures/aromatherapy.jpg" alt="Massage therapist applying effleurage technique" loading="lazy" />
+      </div>
+      <div class="two-col-text">
+        <div class="eyebrow" style="margin-bottom:16px">
+          <div class="eyebrow-line"></div>
+          <span class="eyebrow-text">The Technique</span>
+        </div>
+        <h2>Four movements of Swedish Massage.<br /><em>One profound effect.</em></h2>
+        <p><strong>Effleurage</strong> — long, gliding movements — opens and closes the session, warming tissue and signaling safety to the nervous system. <strong>Petrissage</strong> gently kneads and lifts the muscle belly, releasing superficial tension without force.</p>
+        <p><strong>Friction</strong> applies small circular pressure to dissolve localized tension, while <strong>tapotement</strong> — light rhythmic percussion — energizes circulation and signals tissue to release. The sequence follows the body's natural fluid and nerve pathways, from periphery to core.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TWO COL — WHAT TO EXPECT -->
+  <div class="container">
+    <div class="two-col reverse">
+      <div class="two-col-text">
+        <div class="eyebrow" style="margin-bottom:16px">
+          <div class="eyebrow-line"></div>
+          <span class="eyebrow-text">Your Session</span>
+        </div>
+        <h2>What to expect<br /><em>from start to finish.</em></h2>
+        <p>We arrive at your home or hotel with a complete professional setup — organic linen, table, aromatherapy diffusing, and premium CBD oil prepared. You won't need to do anything except settle in.</p>
+        <p>Pressure is intentionally moderate — present enough to be felt deeply, light enough to never create tension.</p>
+        <p>Every complimentary amenity is included: fresh eyes treatment, aromatherapy, and more. The Drift is our most complete sensory experience.</p>
+      </div>
+      <div class="two-col-img">
+        <img src="./driftpictures/driftvibe.jpg" alt="drift vibe" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <!-- IDEAL FOR -->
+  <div class="ideal-section">
+    <div class="ideal-glow"></div>
+    <div class="ideal-inner">
+      <div class="eyebrow" style="margin-bottom:20px">
+        <div class="ideal-line light"></div>
+        <span class="ideal-text light">Who it's for</span>
+      </div>
+      <h2>The Drift is ideal for<br /><em>anyone who needs to return to themselves.</em></h2>
+      <div class="ideal-grid">
+        <div class="ideal-card">
+          <div class="ideal-card-title">High-stress professionals</div>
+          <div class="ideal-card-desc">Executives, creatives, and entrepreneurs carrying chronic tension. The Drift is a clinical reset, not a luxury.</div>
+        </div>
+        <div class="ideal-card">
+          <div class="ideal-card-title">Sleep disorders</div>
+          <div class="ideal-card-desc">Difficulty sleeping or staying asleep is often a nervous system issue. Regular sessions have a compounding restorative effect.</div>
+        </div>
+        <div class="ideal-card">
+          <div class="ideal-card-title">Prenatal clients</div>
+          <div class="ideal-card-desc">The Drift's gentle pressure and full adaptability makes it one of the safest and most nurturing options during pregnancy.</div>
+        </div>
+        <div class="ideal-card">
+          <div class="ideal-card-title">Burnout & exhaustion</div>
+          <div class="ideal-card-desc">When the body has been running on empty too long, deep structural work isn't the answer. Restoration is.</div>
+        </div>
+        <div class="ideal-card">
+          <div class="ideal-card-title">First-time clients</div>
+          <div class="ideal-card-desc">New to massage therapy? The Drift is the ideal starting point — accessible, deeply effective, and universally well-tolerated.</div>
+        </div>
+        <div class="ideal-card">
+          <div class="ideal-card-title">Maintenance & prevention</div>
+          <div class="ideal-card-desc">Regular sessions prevent the accumulation of tension that eventually requires clinical intervention. The best treatment is prevention.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-section">
+    <div class="cta-inner">
+      <span class="cta-label">Ready to drift?</span>
+      <h2>Book your session.<br /><em>We come to you.</em></h2>
+      <p>West Hollywood · Beverly Hills · Bel Air · Hollywood Hills · Laurel Canyon · Westwood · Century City · West LA · Sawtelle · Hancock Park · Mid-City</p>
+      <div class="cta-btns">
+        <a href="tel:+13105550100" class="btn-dark">Text (310) 555-0100</a>
+        <a href="/" class="btn-link">← Explore all services</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="page-footer">
+    <a href="/" class="page-footer-logo">Massage <span>Near Me</span></a>
+    <div class="page-footer-copy">© 2026 Massage Near Me · West Hollywood, CA</div>
+  </footer>
+
+</body>
+</html>

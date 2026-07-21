@@ -59,27 +59,27 @@ const services = [
     learnMoreLabel: 'What is The Bloom?',
   },
 
-{
-  id: 'four-hands',
-  title: 'Four Hands Ritual',
-  category: 'Luxury',
-  description: 'A deeply immersive massage experience performed by two licensed therapists working in synchronized flow. Designed to create full-body relaxation, nervous system reset, and a true luxury spa experience in your own space.',
-  durations: ['60 min', '90 min'],
-  image: fourhands,
-  learnMore: '/fourhands/four-hands.html',
-  learnMoreLabel: 'What is Four Hands Ritual?',
-},
+// {
+//   id: 'four-hands',
+//   title: 'Four Hands Ritual',
+//   category: 'Luxury',
+//   description: 'A deeply immersive massage experience performed by two licensed therapists working in synchronized flow. Designed to create full-body relaxation, nervous system reset, and a true luxury spa experience in your own space.',
+//   durations: ['60 min', '90 min'],
+//   image: fourhands,
+//   learnMore: '/fourhands/four-hands.html',
+//   learnMoreLabel: 'What is Four Hands Ritual?',
+// },
 
-  {
-    id: 'couples',
-    title: 'The Shared Ritual',
-    category: 'Couples',
-    description: 'Side-by-side sessions with two licensed therapists, perfectly synchronized. A shared moment of restoration — ideal for partners, friends, or a luxury gift.',
-    durations: ['60 min', '90 min'],
-    image: couples,
-    learnMore: '/couples/couples.html',
-    learnMoreLabel: 'What The Shared Ritual?',
-  },
+//   {
+//     id: 'couples',
+//     title: 'The Shared Ritual',
+//     category: 'Couples',
+//     description: 'Side-by-side sessions with two licensed therapists, perfectly synchronized. A shared moment of restoration — ideal for partners, friends, or a luxury gift.',
+//     durations: ['60 min', '90 min'],
+//     image: couples,
+//     learnMore: '/couples/couples.html',
+//     learnMoreLabel: 'What The Shared Ritual?',
+//   },
 ];
 
 export default function Services() {
@@ -262,10 +262,10 @@ export default function Services() {
               color: 'var(--warm-black)',
               marginBottom: '4px',
             }}>
-              We specialize in injury rehabilitation.
+              I specialize in injury rehabilitation.
             </p>
             <p style={{ fontSize: '14px', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
-              Whether you're recovering from a sports injury, surgery, or chronic pain — our clinical background means we treat you like a whole person, not a symptom.
+              Whether you're recovering from a sports injury, surgery, or chronic pain — My clinical background means that I treat you like a whole person, not a symptom.
             </p>
           </div>
         </div>

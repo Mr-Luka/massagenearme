@@ -73,39 +73,32 @@ export default function About() {
 
           /* ── Mobile: diagonal stacked ── */
           @media (max-width: 991px) {
-            .about-grid {
-              grid-template-columns: 1fr;
-              gap: 40px;
-            }
-            .photos-container {
-              display: block;
-              position: relative;
-              height: 400px;
-              max-width: 500px;
-              margin: 0 auto;
-            }
-            .photo-card {
-              position: absolute;
-              width: 54%;
-              height: 88%;
-            }
-            .photo-female {
-              top: 0;
-              left: 0;
-            }
-            .photo-male {
-              top: 44%;
-              right: 0;
-            }
-            .years-badge {
-              bottom: auto;
-              left: 80%;
-              top: 20%;
-              transform: translate(-50%, -50%);
-              width: 80px;
-              height: 80px;
-            }
-          }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .photos-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    max-width: 400px;
+    margin: 3rem auto 0 auto;
+    position: relative;
+  }
+  .photo-card {
+    width: 84%;
+    height: 130%;
+  }
+  .years-badge {
+    position: absolute;
+    left: 68%;
+    top: -15%;
+    transform: translate(50%, -50%);
+    width: 80px;
+    height: 80px;
+  }
+}
 
           @media (max-width: 480px) {
             .photos-container {
@@ -135,10 +128,6 @@ export default function About() {
           {/* Images */}
           <div className="photos-container">
 
-            <div className="photo-card photo-female">
-              <img src={female} alt="Professional massage therapist" />
-            </div>
-
             <div className="photo-card photo-male">
               <img src={male} alt="Male massage therapist" />
             </div>
@@ -155,7 +144,7 @@ export default function About() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '20px' }}>
               <div style={{ width: '24px', height: '1px', background: 'var(--sage)' }} />
               <span style={{ fontSize: '11px', fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--sage)' }}>
-                About Us
+                About Me
               </span>
             </div>
 
@@ -167,26 +156,25 @@ export default function About() {
               color: 'var(--warm-black)',
               marginBottom: '24px',
             }}>
-              Two therapists.<br />
-              One shared commitment<br />
+              Shared commitment<br />
               to <em style={{ fontStyle: 'italic' }}>genuine healing.</em>
             </h2>
 
             <p style={{ fontSize: '15px', color: 'var(--text-secondary)', lineHeight: 1.7, marginBottom: '20px' }}>
-              We're two licensed massage therapists with over 14 years of experience each — trained in clinical, medical, and luxury wellness modalities. We've worked with athletes, post-surgical patients, and prenatal clients who need real results.
+              I am licensed massage therapists with over 14 years of experience, trained in therapeutic, clinical, medical and luxury wellness modalities. I work with athletes and post-surgical patients who need real results.
             </p>
 
             <p style={{ fontSize: '15px', color: 'var(--text-secondary)', lineHeight: 1.7, marginBottom: '32px' }}>
-              We bring a fully equipped, meticulously prepared luxury setup to your sanctuary—be it a home, hotel suite, or office in Los Angeles.
+              I bring a fully equipped, meticulously prepared luxury setup to your sanctuary—be it a home, hotel suite, or office in Los Angeles, or my home in West Hollywood.
             </p>
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '12px' }}>
               {[
                 'Licensed Massage Therapists (CA)',
-                'Certified in Vodder MLD Technique',
-                'Brazilian MLD Post-Op Specialists',
-                'Prenatal Massage Certified',
                 'Advanced Medical Deep Tissue Training',
+                'Face lift Medical Therapy with microcurrent',
+                'TMJ release',
+                'Cupping',
               ].map((c) => (
                 <div key={c} style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
                   <div style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'var(--sage)', flexShrink: 0 }} />

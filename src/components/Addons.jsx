@@ -40,7 +40,7 @@ const addons = [
 export default function Addons() {
   const [hovered, setHovered] = useState(null);
 
-  return (
+return (
     <section
       id="addons"
       style={{
@@ -304,7 +304,7 @@ export default function Addons() {
         </div>
 
         {/* Bottom note */}
-        <div
+        {/* <div
           style={{
             marginTop: '28px',
             padding: '24px',
@@ -345,7 +345,7 @@ export default function Addons() {
             orthopedic procedures, or surgeries requiring lymphatic drainage
             for optimal healing.
           </p>
-        </div>
+        </div> */}
       </div>
     </section>
   );

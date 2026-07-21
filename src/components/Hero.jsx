@@ -103,7 +103,7 @@ export default function Hero() {
           transform: loaded ? 'translateY(0)' : 'translateY(20px)',
           transition: 'opacity 0.9s ease 0.2s, transform 0.9s ease 0.2s',
         }}>
-          14+ years of clinical expertise. We come to your home, your hotel, wherever you need us — with everything included.
+          14+ years of clinical expertise. I come to your home, your hotel, wherever you need me — with everything included.
         </p>
 
         {/* CTAs */}
@@ -168,7 +168,7 @@ export default function Hero() {
         </div>
 
         {/* Stats strip */}
-        <div style={{
+        {/* <div style={{
           display: 'flex',
           gap: '48px',
           marginTop: '80px',
@@ -205,7 +205,7 @@ export default function Hero() {
               </div>
             </div>
           ))}
-        </div>
+        </div> */}
       </div>
 
       {/* Scroll indicator */}

@@ -151,7 +151,7 @@ export default function Contact() {
               color: 'var(--white)', marginBottom: '16px',
             }}>
               Ready to restore?<br />
-              <em style={{ fontStyle: 'italic', color: 'var(--sage-light)' }}>Text us.</em>
+              <em style={{ fontStyle: 'italic', color: 'var(--sage-light)' }}>Text me.</em>
             </h2>
 
             <p style={{
@@ -191,7 +191,7 @@ export default function Contact() {
             <div className="contact-availability">
               <div className="contact-dot" />
               <p className="contact-availability-text">
-                Available 7 days a week · 9am – 9pm · Los Angeles · Hotels & private homes
+                Available 7 days a week · 9am – 8pm · Los Angeles · Hotels & private homes
               </p>
             </div>
 
